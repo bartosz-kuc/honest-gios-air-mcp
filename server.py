@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Bartosz Kuć
+# SPDX-License-Identifier: MIT
 """gios-air-mcp — MCP server for GIOŚ air quality public API (v1).
 
 Wraps https://api.gios.gov.pl/pjp-api/v1/ — the Polish Chief Inspectorate
