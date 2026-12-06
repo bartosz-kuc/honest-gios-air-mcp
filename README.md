@@ -1,5 +1,7 @@
 # honest-gios-air-mcp
 
+<!-- mcp-name: io.github.bartosz-kuc/honest-gios-air-mcp -->
+
 Local MCP server for the **GIOŚ (Główny Inspektorat Ochrony Środowiska) air-quality public API** — the official Polish state environmental monitoring feed for PM2.5, PM10, NO2, SO2, O3, CO, C6H6, and the composite air-quality index.
 
 Part of the [honest-mcp family](https://github.com/bartosz-kuc?tab=repositories) of small, auditable, local-first MCP servers.
@@ -65,6 +67,29 @@ Claude Desktop `claude_desktop_config.json`:
   }
 }
 ```
+
+### Alternative: install from PyPI (`uvx`)
+
+The server is also published on PyPI as `honest-gios-air-mcp`, so you can skip the clone and the venv. With [uv](https://docs.astral.sh/uv/) installed:
+
+```bash
+claude mcp add gios-air -- uvx honest-gios-air-mcp
+```
+
+Claude Desktop `claude_desktop_config.json`:
+
+```json
+{
+  "mcpServers": {
+    "gios-air": {
+      "command": "uvx",
+      "args": ["honest-gios-air-mcp"]
+    }
+  }
+}
+```
+
+`pip install honest-gios-air-mcp` works too; it installs the `honest-gios-air-mcp` command.
 
 ## Example usage
 
